@@ -1,0 +1,3 @@
+jshop:
+  security:
+    enabled: false

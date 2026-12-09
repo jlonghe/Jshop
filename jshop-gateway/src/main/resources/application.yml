@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: jshop-gateway
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+jshop:
+  security:
+    enabled: ${JSHOP_SECURITY_ENABLED:true}
+  gateway:
+    user-service-uri: ${JSHOP_USER_SERVICE_URI:http://localhost:8081}
+    auth-service-uri: ${JSHOP_AUTH_SERVICE_URI:http://localhost:9090}

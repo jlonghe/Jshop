@@ -18,5 +18,7 @@
   <modules>
     <module>jshop-common-core</module>
     <module>jshop-common-web</module>
+    <module>jshop-common-security</module>
+    <module>jshop-common-data</module>
   </modules>
 </project>

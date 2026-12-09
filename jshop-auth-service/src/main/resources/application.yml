@@ -1,0 +1,20 @@
+server:
+  port: 9090
+
+spring:
+  application:
+    name: jshop-auth-service
+  threads:
+    virtual:
+      enabled: true
+
+jshop:
+  auth:
+    issuer-uri: ${JSHOP_AUTH_ISSUER_URI:http://localhost:8180/realms/jshop}
+    client-id: ${JSHOP_AUTH_CLIENT_ID:jshop-web}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

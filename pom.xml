@@ -20,6 +20,8 @@
 
   <modules>
     <module>jshop-common</module>
+    <module>jshop-gateway</module>
+    <module>jshop-auth-service</module>
     <module>jshop-user-service</module>
   </modules>
 
